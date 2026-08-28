@@ -1,0 +1,21 @@
+/* 1win — типографика Unbounded (акцент) + Nunito (body) */
+
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800;900&family=Onest:wght@600;700;800&family=Nunito:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Цвет-палитра дефолтная (перекрывается palette-1win.css) */
+  --lb-c-2589FF: #21B0FF;
+  --lb-c-25475C: #B4C0D3;
+  --lb-c-111117: #FFFFFF;
+  --lb-c-FFFFFF: #FFFFFF;
+  --lb-c-5A7EA8: #7A88A0;
+  --lb-c-2A7AD9: #0E75D3;
+  --lb-c-262D36: #2A3547;
+  --lb-c-06060C: #0F1620;
+  --lb-c-09091C: #1A2333;
+
+  /* Типографика — Unbounded на заголовки (акцент), Nunito на body */
+  --lb-font-display: 'Unbounded', 'Onest', 'Nunito', 'Segoe UI', Arial, sans-serif;
+  --lb-font-title:   'Unbounded', 'Onest', 'Nunito', 'Segoe UI', Arial, sans-serif;
+  --lb-font-body:    'Nunito', 'Onest', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+}
